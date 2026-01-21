@@ -1,3 +1,5 @@
-import { type RouteConfig, index } from "@react-router/dev/routes";
+import { type RouteConfig, index, route } from '@react-router/dev/routes';
 
-export default [index("routes/home.tsx")] satisfies RouteConfig;
+const filePrefix = (fileName: string) => `routes/${fileName}.tsx`;
+
+export default [index(filePrefix('home')), route('/about', filePrefix('about'))] satisfies RouteConfig;

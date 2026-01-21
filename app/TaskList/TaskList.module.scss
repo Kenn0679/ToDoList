@@ -1,0 +1,98 @@
+.taskContainer {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.taskList {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.title {
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2d3142;
+  letter-spacing: 1px;
+  text-align: center;
+}
+.task {
+  max-width: 100%;
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  align-items: center;
+
+  background: #f7f7fa;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.06);
+  padding: 1rem 1.5rem;
+  transition: box-shadow 0.2s;
+  justify-content: space-between;
+  height: fit-content;
+  &:not(:last-child) {
+    margin-bottom: 1rem;
+  }
+  &:hover {
+    box-shadow: 0 4px 16px rgba(44, 62, 80, 0.12);
+    background: #f0f4fa;
+  }
+}
+
+.taskItem {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.taskCheckbox {
+  flex: 0 0 10%;
+  max-width: 10%;
+  height: 2rem;
+  margin-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.taskName {
+  flex: 0 0 70%;
+  max-width: 70%;
+  padding: 0 0 0.5rem 1rem;
+  color: #383f50;
+  font-size: 1.1rem;
+  word-break: break-word;
+  transition: color 0.2s;
+  &.taskNameDone {
+    text-decoration: line-through;
+    color: #a9abb3;
+  }
+}
+
+.taskAction {
+  flex: 0 0 20%;
+  max-width: 20%;
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.taskAction button {
+  background: #e0e4ea;
+  border: none;
+  border-radius: 4px;
+  padding: 0.4rem 0.8rem;
+  color: #2d3142;
+  font-size: 1rem;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.taskAction button:hover {
+  background: #2d3142;
+  color: #fff;
+}

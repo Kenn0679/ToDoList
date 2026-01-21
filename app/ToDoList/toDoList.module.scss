@@ -1,0 +1,27 @@
+.todoListContainer {
+  background-color: #fff;
+  color: black;
+  max-width: 40rem;
+  padding: 2rem;
+  margin: 0 auto;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+  height: fit-content;
+}
+
+.todoListTitle {
+  font-size: 2.2rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 2rem;
+  letter-spacing: 1px;
+}
+
+.todoListInput {
+  margin-bottom: 2rem;
+}
+
+.todoListTasks {
+  margin-top: 1rem;
+}

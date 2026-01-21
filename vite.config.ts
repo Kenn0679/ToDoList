@@ -5,5 +5,11 @@ import tsconfigPaths from 'vite-tsconfig-paths';
 import devtoolsJson from 'vite-plugin-devtools-json';
 
 export default defineConfig({
+  server: {
+    port: 3000
+  },
+  css: {
+    devSourcemap: true
+  },
   plugins: [devtoolsJson(), tailwindcss(), reactRouter(), tsconfigPaths()]
 });
