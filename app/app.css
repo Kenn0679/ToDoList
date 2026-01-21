@@ -6,7 +6,17 @@
     'Noto Color Emoji';
 }
 
-html,
+* {
+  marin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 10px;
+  --font-size: 2rem;
+}
+
 body {
   @media (prefers-color-scheme: dark) {
     color-scheme: dark;
@@ -31,4 +41,32 @@ button {
   border-radius: 1rem;
   border: 1px solid rgba(0, 0, 0, 0.1);
   box-shadow: 1.5rem 1.5rem 2rem rgba(0, 0, 0, 0.1);
+}
+
+body {
+  margin: 0;
+  font-size: var(--font-size);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: gray;
+}
+
+input,
+button {
+  font-size: var(--font-size);
+}
+
+body {
+  margin: 0;
+  font-size: var(--font-size);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: gray;
+}
+
+input,
+button {
+  font-size: var(--font-size);
 }
