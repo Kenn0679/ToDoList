@@ -1,3 +1,4 @@
+import Count from '~/Count/Count';
 import type { Route } from './+types/home';
 import ToDoList from '~/ToDoList/ToDoList';
 
@@ -8,7 +9,8 @@ export function meta({}: Route.MetaArgs) {
 export default function Home() {
   return (
     <div>
-      <ToDoList />
+      {/* <ToDoList /> */}
+      <Count />
     </div>
   );
 }
